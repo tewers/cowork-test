@@ -1,0 +1,1 @@
+Dies ist ein Test-Repository für Claude CoWork
